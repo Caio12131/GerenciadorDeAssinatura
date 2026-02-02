@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SaaSAssinaturas.Api/SaaSAssinaturas.Api.csproj" />
+  <Project Path="SaaSAssinaturas.Application/SaaSAssinaturas.Application.csproj" />
+  <Project Path="SaaSAssinaturas.Domain/SaaSAssinaturas.Domain.csproj" />
+  <Project Path="SaaSAssinaturas.Infrastructure/SaaSAssinaturas.Infrastructure.csproj" />
+</Solution>

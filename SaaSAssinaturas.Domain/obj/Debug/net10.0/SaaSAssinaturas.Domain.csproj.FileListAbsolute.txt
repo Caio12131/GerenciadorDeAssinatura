@@ -1,0 +1,11 @@
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\bin\Debug\net10.0\SaaSAssinaturas.Domain.deps.json
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\bin\Debug\net10.0\SaaSAssinaturas.Domain.dll
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\bin\Debug\net10.0\SaaSAssinaturas.Domain.pdb
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\obj\Debug\net10.0\SaaSAssinaturas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\obj\Debug\net10.0\SaaSAssinaturas.Domain.AssemblyInfoInputs.cache
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\obj\Debug\net10.0\SaaSAssinaturas.Domain.AssemblyInfo.cs
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\obj\Debug\net10.0\SaaSAssinaturas.Domain.csproj.CoreCompileInputs.cache
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\obj\Debug\net10.0\SaaSAssinaturas.Domain.dll
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\obj\Debug\net10.0\refint\SaaSAssinaturas.Domain.dll
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\obj\Debug\net10.0\SaaSAssinaturas.Domain.pdb
+C:\Users\caioc\Music\assinatura\SaaSAssinaturas.Domain\obj\Debug\net10.0\ref\SaaSAssinaturas.Domain.dll

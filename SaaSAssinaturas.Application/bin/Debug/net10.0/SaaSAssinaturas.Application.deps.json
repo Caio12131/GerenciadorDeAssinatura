@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SaaSAssinaturas.Application/1.0.0": {
+        "dependencies": {
+          "SaaSAssinaturas.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SaaSAssinaturas.Application.dll": {}
+        }
+      },
+      "SaaSAssinaturas.Domain/1.0.0": {
+        "runtime": {
+          "SaaSAssinaturas.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SaaSAssinaturas.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SaaSAssinaturas.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
